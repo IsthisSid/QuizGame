@@ -1,3 +1,5 @@
+> ✧ *From the Archive: an early project from when I was learning to code. Kept as it was, no longer maintained.*
+
 # QuizGame
 
 A quiz game created with C# and Unity. There are no geniuses here! :)
